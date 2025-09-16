@@ -1,0 +1,1 @@
+Note: This project requires a live server to run properly due to API requests.
